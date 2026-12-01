@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daily Protein Calculator | Vitality Dose</title>
+  <meta name="description" content="Calculate your daily and per-meal protein needs for fat loss, maintenance, or lean muscle gain.">
+  <link rel="canonical" href="https://vitalitydose.in/calculators/daily-protein-calculator.html">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="stylesheet" href="/assets/css/global.css">
+  <!-- Microsoft Clarity -->
+  <script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "zmbrfdmeek");
+  </script>
+  <!-- Google Tag Manager -->
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-T474T53V"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
+</head>
+<body>
+  <div id="site-header"></div>
+  <main class="vd-section">
+    <div class="vd-container" style="max-width:760px;">
+      <span class="vd-badge">Calculator 02</span>
+      <h1>Daily Protein Calculator</h1>
+      <div class="vd-card" style="margin-top:1.25rem;">
+        <form id="calc-protein-form">
+          <div class="vd-form-grid">
+            <div class="vd-form-group"><label for="pro-weight">Current Weight (kg)</label><input id="pro-weight" type="number" step="0.1" class="vd-input" value="70" required></div>
+            <div class="vd-form-group">
+              <label for="pro-goal">Goal &amp; Activity</label>
+              <select id="pro-goal" class="vd-input">
+                <option value="1.0">General Wellness (Sedentary)</option>
+                <option value="1.2">Active Maintenance</option>
+                <option value="1.6" selected>Fat Loss &amp; Muscle Preservation</option>
+                <option value="1.8">Lean Muscle Gain &amp; Strength</option>
+              </select>
+            </div>
+          </div>
+          <button type="submit" class="vd-btn vd-btn-copper" style="margin-top:1.25rem;">Calculate Protein Target</button>
+        </form>
+        <div id="calc-protein-result" class="vd-result-box">
+          <div class="vd-result-grid">
+            <div class="vd-stat"><div class="vd-stat-label">Daily Protein</div><div class="vd-stat-val" id="res-pro-daily">--</div></div>
+            <div class="vd-stat"><div class="vd-stat-label">Per Meal (4x/day)</div><div class="vd-stat-val" id="res-pro-meal">--</div></div>
+          </div>
+          <a id="pro-wa-btn" href="#" target="_blank" rel="noopener noreferrer" class="vd-btn vd-btn-copper">Get Sample High-Protein Indian Meal Plan</a>
+        </div>
+      </div>
+    </div>
+  </main>
+  <div id="site-footer"></div>
+  <script src="/assets/js/global.js" defer></script>
+  <script src="/assets/js/calculators.js" defer></script>
+</body>
+</html>
