@@ -13,13 +13,22 @@
 - **Body Composition Analysis (BCA):** Omron Karada Scan HBF-375 tracking visceral fat, skeletal muscle %, body fat %, BMR, biological age, and BMI.
 - **Coaching Programs:** 12-Day & 26-Day Wellness Passes and 1-on-1 Nutrition & Lifestyle Coaching.
 
-## Key Pages
+## Local Service Pages
+- [Dachepalli Wellness Centre](https://vitalitydose.in/dachepalli.html)
+- [Guntur & Gurazala Coaching](https://vitalitydose.in/guntur.html)
+- [Bengaluru Online Coaching](https://vitalitydose.in/bengaluru.html)
+
+## Key Pages & Guides
 - [Home](https://vitalitydose.in/)
 - [Coaching Programs](https://vitalitydose.in/programs/)
 - [Nutrition Solutions](https://vitalitydose.in/solutions/)
 - [Wellness Calculators](https://vitalitydose.in/calculators/)
 - [Client Testimonials](https://vitalitydose.in/testimonials/)
 - [Wellness Blog](https://vitalitydose.in/blog/)
+- [Visceral Fat vs. Scale Weight](https://vitalitydose.in/blog/visceral-fat-vs-scale-weight.html)
+- [Protein Pacing for Indian Diets](https://vitalitydose.in/blog/high-protein-indian-meals.html)
+- [Bloating, Fiber & Probiotics](https://vitalitydose.in/blog/bloating-fiber-probiotics-hydration.html)
+- [Stop Afternoon Energy Crashes](https://vitalitydose.in/blog/afternoon-energy-crashes-tea-polyphenols.html)
 - [Contact & Book BCA](https://vitalitydose.in/contact.html)
 
 ## Disclaimer
