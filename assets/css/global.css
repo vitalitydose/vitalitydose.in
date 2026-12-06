@@ -1,5 +1,5 @@
 /* =========================================
-   VITALITY DOSE — GLOBAL DESIGN SYSTEM
+   VITALITY DOSE — BRAND IDENTITY SYSTEM
    ========================================= */
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@600;700&family=Playfair+Display:ital,wght@0,400;1,400&display=swap');
 
@@ -14,38 +14,47 @@
   --vd-ink: #1A1A1A;
   --vd-border: rgba(45, 67, 61, 0.14);
   --vd-radius: 12px;
-  --vd-shadow: 0 4px 18px rgba(45, 67, 61, 0.08);
+  --vd-shadow: 0 4px 18px rgba(45, 67, 61, 0.06);
   --vd-max-w: 1140px;
 }
 
 * { box-sizing: border-box; margin: 0; padding: 0; }
-
 html { scroll-behavior: smooth; }
 
+/* Canvas & Technical Data (Body) */
 body {
   font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-weight: 400;
   background-color: var(--vd-ivory);
   color: var(--vd-ink);
-  line-height: 1.65;
+  line-height: 1.6;
   -webkit-font-smoothing: antialiased;
 }
 
+/* Primary Identity — Headings (Montserrat, All Caps, Bold, Tracking +200) */
 h1, h2, h3, h4 {
   font-family: 'Montserrat', sans-serif;
-  color: var(--vd-forest);
-  line-height: 1.25;
   font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  color: var(--vd-forest);
+  line-height: 1.3;
 }
 
-h1 { font-size: clamp(2rem, 4vw, 3rem); margin-bottom: 1rem; }
-h2 { font-size: clamp(1.5rem, 3vw, 2.2rem); margin-bottom: 1rem; }
-h3 { font-size: 1.2rem; margin-bottom: 0.5rem; }
+h1 { font-size: clamp(1.75rem, 3.6vw, 2.65rem); margin-bottom: 1rem; }
+h2 { font-size: clamp(1.3rem, 2.6vw, 1.85rem); margin-bottom: 1rem; }
+h3 { font-size: 1.05rem; margin-bottom: 0.6rem; }
 
-.vd-tagline {
+/* Narrative Hook — Sub-headlines & Quotes (Playfair Display, Italic, Vitality Slate) */
+.vd-tagline, .vd-subhead, blockquote {
   font-family: 'Playfair Display', serif;
   font-style: italic;
-  color: var(--vd-copper);
-  font-size: 1.1rem;
+  font-weight: 400;
+  text-transform: none;
+  letter-spacing: 0.01em;
+  color: var(--vd-slate);
+  font-size: 1.2rem;
+  line-height: 1.5;
 }
 
 a { color: var(--vd-forest); text-decoration: none; transition: 0.2s ease; }
@@ -54,30 +63,47 @@ img { max-width: 100%; height: auto; display: block; }
 /* Layout */
 .vd-container { width: 92%; max-width: var(--vd-max-w); margin: 0 auto; }
 .vd-section { padding: 4rem 0; }
-.vd-section-dark { background: var(--vd-forest); color: var(--vd-ivory); }
-.vd-section-dark h1, .vd-section-dark h2, .vd-section-dark h3 { color: var(--vd-ivory); }
-.vd-section-dark p { color: rgba(249, 247, 242, 0.88); }
+
+/* Brand Surface Variations */
+.vd-surface-primary { background: var(--vd-ivory); color: var(--vd-ink); }
+.vd-section-dark, .vd-surface-reverse { background: var(--vd-forest); color: var(--vd-ivory); }
+.vd-surface-tonal { background: var(--vd-slate); color: var(--vd-ivory); }
+.vd-surface-premium { background: var(--vd-ink); color: var(--vd-ivory); }
+
+.vd-section-dark h1, .vd-section-dark h2, .vd-section-dark h3,
+.vd-surface-reverse h1, .vd-surface-reverse h2, .vd-surface-reverse h3,
+.vd-surface-tonal h1, .vd-surface-tonal h2, .vd-surface-tonal h3 {
+  color: var(--vd-ivory);
+}
+.vd-surface-premium h1, .vd-surface-premium h2, .vd-surface-premium h3 {
+  color: var(--vd-copper);
+}
+.vd-section-dark p, .vd-surface-reverse p, .vd-surface-tonal p, .vd-surface-premium p {
+  color: rgba(249, 247, 242, 0.88);
+}
 
 .vd-grid { display: grid; gap: 1.5rem; }
 .vd-grid-2 { grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }
 .vd-grid-3 { grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
 
-/* Cards */
+/* Matte Cards */
 .vd-card {
-  background: var(--vd-white);
+  background: var(--vd-ivory);
   border: 1px solid var(--vd-border);
   border-radius: var(--vd-radius);
   padding: 1.75rem;
   box-shadow: var(--vd-shadow);
 }
 
-/* Buttons */
+/* Action / Call Buttons (Montserrat, Semi-Bold, Uppercase) */
 .vd-btn {
   display: inline-block;
   font-family: 'Montserrat', sans-serif;
   font-weight: 600;
-  font-size: 0.95rem;
-  padding: 0.85rem 1.5rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-size: 0.85rem;
+  padding: 0.9rem 1.5rem;
   border-radius: 8px;
   cursor: pointer;
   border: 2px solid transparent;
@@ -90,7 +116,7 @@ img { max-width: 100%; height: auto; display: block; }
 .vd-btn-outline { border-color: var(--vd-forest); color: var(--vd-forest); background: transparent; }
 .vd-btn-outline:hover { background: var(--vd-forest); color: var(--vd-ivory); }
 
-/* Header & Nav */
+/* Header & Primary Logo */
 .vd-header {
   background: var(--vd-ivory);
   border-bottom: 1px solid var(--vd-border);
@@ -107,16 +133,18 @@ img { max-width: 100%; height: auto; display: block; }
 .vd-brand {
   display: flex;
   align-items: center;
-  gap: 0.6rem;
+  gap: 0.65rem;
   font-family: 'Montserrat', sans-serif;
   font-weight: 700;
-  font-size: 1.15rem;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  font-size: 1.05rem;
   color: var(--vd-forest);
 }
 .vd-brand img { height: 36px; width: auto; }
 
-.vd-nav { display: flex; align-items: center; gap: 1.4rem; list-style: none; }
-.vd-nav a { font-size: 0.92rem; font-weight: 500; color: var(--vd-slate); }
+.vd-nav { display: flex; align-items: center; gap: 1.35rem; list-style: none; }
+.vd-nav a { font-size: 0.9rem; font-weight: 500; color: var(--vd-slate); }
 .vd-nav a:hover, .vd-nav a.active { color: var(--vd-copper); }
 
 .vd-menu-btn {
@@ -132,7 +160,7 @@ img { max-width: 100%; height: auto; display: block; }
 
 /* Google Map Embed */
 .vd-map-card {
-  background: var(--vd-white);
+  background: var(--vd-ivory);
   border: 1px solid var(--vd-border);
   border-radius: var(--vd-radius);
   overflow: hidden;
@@ -141,39 +169,46 @@ img { max-width: 100%; height: auto; display: block; }
 .vd-map-embed { position: relative; width: 100%; padding-bottom: 65%; height: 0; }
 .vd-map-embed iframe { position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0; }
 
-/* Metrics Strip */
-.vd-metrics { display: flex; flex-wrap: wrap; gap: 0.6rem; margin: 0.9rem 0; }
-.vd-metric-pill {
-  background: var(--vd-ivory);
-  border: 1px solid var(--vd-border);
-  color: var(--vd-forest);
-  font-size: 0.82rem;
-  font-weight: 600;
-  padding: 0.3rem 0.65rem;
-  border-radius: 6px;
-}
-
-/* Hero, Badges, Filters & Cards */
-.vd-hero { padding: 4.5rem 0 3.5rem; }
+/* Highlights & Vital Stat Pills (Montserrat, Semi-Bold, Uppercase, Copper) */
 .vd-badge {
   display: inline-block;
-  font-size: 0.78rem;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.76rem;
   font-weight: 600;
-  letter-spacing: 0.06em;
+  letter-spacing: 0.14em;
   text-transform: uppercase;
   color: var(--vd-copper);
   margin-bottom: 0.75rem;
 }
+.vd-metrics { display: flex; flex-wrap: wrap; gap: 0.6rem; margin: 0.9rem 0; }
+.vd-metric-pill {
+  background: var(--vd-white);
+  border: 1px solid var(--vd-border);
+  color: var(--vd-copper);
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.76rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  padding: 0.35rem 0.7rem;
+  border-radius: 6px;
+}
+
+/* Hero, Filters & Cards */
+.vd-hero { padding: 4.5rem 0 3.5rem; }
 .vd-actions { display: flex; flex-wrap: wrap; gap: 0.9rem; margin-top: 1.5rem; }
 .vd-filter-bar { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-bottom: 2rem; }
 .vd-filter-btn {
   background: var(--vd-white);
   border: 1px solid var(--vd-border);
   color: var(--vd-slate);
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
   padding: 0.5rem 1rem;
   border-radius: 50px;
-  font-size: 0.88rem;
-  font-weight: 500;
   cursor: pointer;
 }
 .vd-filter-btn.active, .vd-filter-btn:hover {
@@ -200,9 +235,9 @@ img { max-width: 100%; height: auto; display: block; }
   padding: 0.75rem 0.9rem;
   border: 1px solid var(--vd-border);
   border-radius: 8px;
-  font-family: inherit;
+  font-family: 'Inter', sans-serif;
   font-size: 0.95rem;
-  background: var(--vd-ivory);
+  background: var(--vd-white);
   color: var(--vd-ink);
 }
 .vd-input:focus { outline: 2px solid var(--vd-copper); border-color: transparent; }
@@ -218,10 +253,10 @@ img { max-width: 100%; height: auto; display: block; }
 .vd-result-box.show { display: block; }
 .vd-result-grid { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); margin: 1rem 0; }
 .vd-stat { background: rgba(255, 255, 255, 0.08); padding: 1rem; border-radius: 8px; }
-.vd-stat-label { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.05em; color: rgba(249, 247, 242, 0.75); }
-.vd-stat-val { font-family: 'Montserrat', sans-serif; font-size: 1.35rem; font-weight: 700; color: var(--vd-copper); margin-top: 0.25rem; }
+.vd-stat-label { font-family: 'Montserrat', sans-serif; font-size: 0.72rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.1em; color: rgba(249, 247, 242, 0.78); }
+.vd-stat-val { font-family: 'Montserrat', sans-serif; font-size: 1.3rem; font-weight: 600; text-transform: uppercase; color: var(--vd-copper); margin-top: 0.25rem; }
 
-/* Footer */
+/* Footer (Reverse Variation: Ivory on Deep Forest) */
 .vd-footer {
   background: var(--vd-forest);
   color: var(--vd-ivory);
@@ -248,8 +283,10 @@ img { max-width: 100%; height: auto; display: block; }
   color: var(--vd-white);
   font-family: 'Montserrat', sans-serif;
   font-weight: 600;
-  font-size: 0.88rem;
-  padding: 0.75rem 1.15rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  font-size: 0.8rem;
+  padding: 0.8rem 1.2rem;
   border-radius: 50px;
   box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
   z-index: 999;
