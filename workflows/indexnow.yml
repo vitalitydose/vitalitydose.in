@@ -19,6 +19,6 @@ jobs:
       - uses: indexnowkit/indexnow-action@v1
         with:
           key: ${{ secrets.INDEXNOW_KEY }}
-          base-url: https://vitalitydose.in/ # Replace with your live site URL
-          sitemap: https://vitalitydose.in/sitemap.xml
+          base-url: https://vitalitydose.in
+          sitemap: https://vitalitydose.in
           new-only: 'true'
